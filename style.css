@@ -1,36 +1,46 @@
-@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
 *{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-nav{
+body {
+    font-family: 'Poppins', sans-serif;
+    text-align: center;
+}
+
+nav {
     display: flex;
 }
 
-header{
+header {
     background-color: rgb(209, 74, 74);
     width: 100%;
     height: 90px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000; 
 }
 
-.esquerda{
+.esquerda {
     width: 50%;
     height: 100%;
     font-family: "Pacifico";
     color: white;
-    padding: 20px;
     font-size: 30px;
     display: flex;
     justify-content: flex-start;
     align-items: center;
     text-align: center;
-    padding: 10px 20px;
+    padding: 18px 20px;
+    letter-spacing: 4px;
 }
 
-.direita{
+.direita {
     width: 50%;
     height: 100%;
     display: flex;
@@ -41,18 +51,36 @@ header{
     color: white;
     font-size: 20px;
     padding: 30px;
+    margin-top: 5px;
     gap: 60px;
 }
 
-.meio{
-    background-image: url(https://s2.glbimg.com/8PjcCpEHh9DBRLe3AQ38mLJODgU=/645x388/i.glbimg.com/og/ig/infoglobo1/f/original/2022/07/11/jair-bolsonaro-coracao.jpg);
+.meio {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(https://www.enfoquems.com.br/wp-content/uploads/media/images/6400/30976//5a1406e4ca1f1ab81354dbf412879696a444d9da141ec.jpg);
     background-repeat: no-repeat;
-    background-size:contain;
-    height: 130vh;
+    background-size: cover;
+    background-position: center center;
+    height: 100vh;
     width: 100%;
+    
+    position: fixed;
+    top: 90px;
 }
 
-.meio::after{
+h1 {
+    font-size: 100px;
+    text-align: center;
+    color: white;
+    letter-spacing: 5px;
+    width: 100%;
+    line-height: 120px;
+    margin-top: -400px; 
+}
+
+.meio::after {
     content: '';
     position: absolute;
     top: 0;
@@ -63,4 +91,24 @@ header{
     background: #130f40;
     opacity: .7;
     z-index: -1;
+}
+
+.conteudo {
+    width: 100%;
+    height: 800px;
+    position: relative;
+    background: white;
+    top: 750px;
+    padding: 30px;
+}
+
+.conteudo h2 {
+    font-size: 30px;
+    letter-spacing: 4px;
+}
+
+.conteudo p {
+    margin-top: 15px;
+    font-size: 15px;
+    line-height: 25px;
 }
